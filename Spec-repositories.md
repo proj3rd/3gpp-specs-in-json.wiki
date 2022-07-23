@@ -1,0 +1,35 @@
+See versons tab
+
+- 36.331
+  - ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=2440
+- 36.413
+  - Tabular, ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=2446
+- 36.423
+  - Tabular, ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=2452
+- 37.355
+  - ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3710
+- 37.483 (rel-17 and higher)
+  - Tabular, ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3957
+- 38.331
+  - ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3197
+- 38.413
+  - Tabular, ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3223
+- 38.423
+  - Tabular, ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3228
+- 38.455
+  - Tabular, ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3256
+- 38.463 (up to rel-16)
+  - Tabular, ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3431
+- 38.473
+  - Tabular, ASN.1
+  - https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3260
